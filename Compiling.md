@@ -15,15 +15,7 @@ To compile with Turbo Pascal 6.0 or 7.0, the TURBO macro must point to your BGI 
 EGAINT will not compile out of the box on the following platforms:
 
 ## Borland Turbo Pascal 4.0 and below
-EGAINT is not compatible with Borland Turbo Pascal 1.0, 2.0, 3.0 due to the lack of support for:
-
- - Missing Turbo Make executable
- - No EGA/VGA or Hercules driver modules
-
-EGAINT may compile after some source modification with Turbo Pascal 4.0, but this is untested.
+EGAINT is not compatible with Borland Turbo Pascal 1.0, 2.0, 3.0, or 4.0 due to missing language and toolkit features.
 
 ## Microsoft Quick Pascal
-EGAINT will not compile with Microsoft Quick Pascal without some modifications, at minimum:
-
- - Removal of `driver` module and associated functions
- - Split the main Pascal unit file (`EG9413.PAS`) into two files
+EGAINT will not compile with Microsoft Quick Pascal due to missing language and IDE features.
